@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2568","verifyYears","All Test Suite","2026-04-20","passed","2026-04-20","veeva.ipl.automation.tests.VerifyLogoAndYearsTest","TestAutomation","veeva.ipl.automation.tests.VerifyLogoAndYearsTest","verifyYears"
+"","70773","checkFooterLinks","All Test Suite","2026-04-20","passed","2026-04-20","veeva.ipl.automation.tests.CheckFooterLinksUITest","TestAutomation","veeva.ipl.automation.tests.CheckFooterLinksUITest","checkFooterLinks"
+"","4936","verifySearchResultsPage","All Test Suite","2026-04-20","passed","2026-04-20","veeva.ipl.automation.tests.VerifySearchResultsTest","TestAutomation","veeva.ipl.automation.tests.VerifySearchResultsTest","verifySearchResultsPage"
+"","1275","verifyPointsTable","All Test Suite","2026-04-20","passed","2026-04-20","veeva.ipl.automation.tests.VerifyPointsTable","TestAutomation","veeva.ipl.automation.tests.VerifyPointsTable","verifyPointsTable"
+"","831","verifyLogos","All Test Suite","2026-04-20","passed","2026-04-20","veeva.ipl.automation.tests.VerifyLogoAndYearsTest","TestAutomation","veeva.ipl.automation.tests.VerifyLogoAndYearsTest","verifyLogos"

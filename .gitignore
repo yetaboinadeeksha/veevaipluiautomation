@@ -1,0 +1,22 @@
+# Compiled files
+*.class
+
+# Logs
+/logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Temp files
+*.tmp
+*.bak
+*.swp
